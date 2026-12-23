@@ -1,0 +1,309 @@
+text,intent
+open chrome,OPEN_BROWSER
+launch chrome,OPEN_BROWSER
+start google chrome,OPEN_BROWSER
+open my browser,OPEN_BROWSER
+launch my browser,OPEN_BROWSER
+start my browser,OPEN_BROWSER
+open the browser,OPEN_BROWSER
+please open chrome,OPEN_BROWSER
+can you launch chrome,OPEN_BROWSER
+go to chrome,OPEN_BROWSER
+open gmail,OPEN_GMAIL
+launch gmail,OPEN_GMAIL
+open my gmail,OPEN_GMAIL
+go to gmail,OPEN_GMAIL
+check my gmail,OPEN_GMAIL
+open my email,OPEN_GMAIL
+launch google mail,OPEN_GMAIL
+take me to gmail,OPEN_GMAIL
+open gmail account,OPEN_GMAIL
+start gmail,OPEN_GMAIL
+open youtube,OPEN_WEBSITE
+open linkedin,OPEN_WEBSITE
+open google,OPEN_WEBSITE
+go to youtube,OPEN_WEBSITE
+launch linkedin,OPEN_WEBSITE
+open the google website,OPEN_WEBSITE
+open youtube website,OPEN_WEBSITE
+open linkedin website,OPEN_WEBSITE
+visit google,OPEN_WEBSITE
+visit youtube,OPEN_WEBSITE
+search python tutorials,SEARCH_WEB
+search for python,SEARCH_WEB
+google machine learning,SEARCH_WEB
+look up data science,SEARCH_WEB
+find information about nlp,SEARCH_WEB
+search artificial intelligence,SEARCH_WEB
+search the web for pandas,SEARCH_WEB
+look up python libraries,SEARCH_WEB
+google power bi tutorials,SEARCH_WEB
+find information about sql,SEARCH_WEB
+open my resume,OPEN_FILE
+open my cv,OPEN_FILE
+open resume,OPEN_FILE
+launch my resume,OPEN_FILE
+open the report,OPEN_FILE
+open my report,OPEN_FILE
+open presentation,OPEN_FILE
+open my presentation,OPEN_FILE
+show my cv,OPEN_FILE
+find and open my resume,OPEN_FILE
+open downloads,OPEN_FOLDER
+open my downloads folder,OPEN_FOLDER
+go to downloads,OPEN_FOLDER
+open documents,OPEN_FOLDER
+open my documents folder,OPEN_FOLDER
+open desktop,OPEN_FOLDER
+open my desktop folder,OPEN_FOLDER
+open pictures,OPEN_FOLDER
+open music folder,OPEN_FOLDER
+open videos folder,OPEN_FOLDER
+take a screenshot,TAKE_SCREENSHOT
+capture my screen,TAKE_SCREENSHOT
+take screenshot,TAKE_SCREENSHOT
+screenshot my screen,TAKE_SCREENSHOT
+capture the desktop,TAKE_SCREENSHOT
+take a picture of my screen,TAKE_SCREENSHOT
+save a screenshot,TAKE_SCREENSHOT
+take screen capture,TAKE_SCREENSHOT
+capture screen,TAKE_SCREENSHOT
+please take a screenshot,TAKE_SCREENSHOT
+increase volume,VOLUME_UP
+turn volume up,VOLUME_UP
+make volume louder,VOLUME_UP
+raise the volume,VOLUME_UP
+increase sound,VOLUME_UP
+make the sound louder,VOLUME_UP
+volume up,VOLUME_UP
+louder please,VOLUME_UP
+turn up my audio,VOLUME_UP
+increase computer volume,VOLUME_UP
+decrease volume,VOLUME_DOWN
+turn volume down,VOLUME_DOWN
+make volume quieter,VOLUME_DOWN
+lower the volume,VOLUME_DOWN
+decrease sound,VOLUME_DOWN
+make the sound quieter,VOLUME_DOWN
+volume down,VOLUME_DOWN
+quieter please,VOLUME_DOWN
+turn down my audio,VOLUME_DOWN
+decrease computer volume,VOLUME_DOWN
+lock my computer,LOCK_COMPUTER
+lock the computer,LOCK_COMPUTER
+lock my pc,LOCK_COMPUTER
+lock the screen,LOCK_COMPUTER
+secure my computer,LOCK_COMPUTER
+please lock the computer,LOCK_COMPUTER
+lock windows,LOCK_COMPUTER
+lock this pc,LOCK_COMPUTER
+lock my desktop,LOCK_COMPUTER
+lock the system,LOCK_COMPUTER
+shutdown computer,SHUTDOWN
+shut down my computer,SHUTDOWN
+turn off computer,SHUTDOWN
+power off my pc,SHUTDOWN
+shutdown my pc,SHUTDOWN
+turn my computer off,SHUTDOWN
+please shut down the computer,SHUTDOWN
+power down the system,SHUTDOWN
+switch off my computer,SHUTDOWN
+shut down windows,SHUTDOWN
+restart computer,RESTART
+restart my pc,RESTART
+reboot computer,RESTART
+restart the system,RESTART
+reboot my computer,RESTART
+please restart windows,RESTART
+restart my desktop,RESTART
+reboot the pc,RESTART
+restart this computer,RESTART
+start the computer again,RESTART
+cancel shutdown,CANCEL_SHUTDOWN
+cancel the shutdown,CANCEL_SHUTDOWN
+stop shutdown,CANCEL_SHUTDOWN
+abort shutdown,CANCEL_SHUTDOWN
+cancel computer shutdown,CANCEL_SHUTDOWN
+stop the restart,CANCEL_SHUTDOWN
+cancel restart,CANCEL_SHUTDOWN
+abort the restart,CANCEL_SHUTDOWN
+stop the shutdown,CANCEL_SHUTDOWN
+cancel pending shutdown,CANCEL_SHUTDOWN
+exit,EXIT
+quit,EXIT
+close phoebe,EXIT
+stop phoebe,EXIT
+goodbye,EXIT
+bye,EXIT
+exit the assistant,EXIT
+quit the assistant,EXIT
+close the program,EXIT
+stop the assistant,EXIT
+show my accounts,SHOW_ACCOUNTS
+show my gmail accounts,SHOW_ACCOUNTS
+show my chrome accounts,SHOW_ACCOUNTS
+show accounts,SHOW_ACCOUNTS
+show account,SHOW_ACCOUNTS
+show my account,SHOW_ACCOUNTS
+show my gmail account,SHOW_ACCOUNTS
+show my chrome account,SHOW_ACCOUNTS
+display my accounts,SHOW_ACCOUNTS
+display my gmail accounts,SHOW_ACCOUNTS
+display my chrome accounts,SHOW_ACCOUNTS
+list my accounts,SHOW_ACCOUNTS
+list accounts,SHOW_ACCOUNTS
+list my gmail accounts,SHOW_ACCOUNTS
+list my chrome accounts,SHOW_ACCOUNTS
+list my chrome profiles,SHOW_ACCOUNTS
+show available accounts,SHOW_ACCOUNTS
+show available gmail accounts,SHOW_ACCOUNTS
+show available chrome accounts,SHOW_ACCOUNTS
+tell me my accounts,SHOW_ACCOUNTS
+tell me my signed in accounts,SHOW_ACCOUNTS
+show my signed in accounts,SHOW_ACCOUNTS
+what are my accounts,SHOW_ACCOUNTS
+what accounts are signed in,SHOW_ACCOUNTS
+which accounts are available,SHOW_ACCOUNTS
+which gmail accounts are signed in,SHOW_ACCOUNTS
+which chrome accounts are signed in,SHOW_ACCOUNTS
+what gmail accounts do I have,SHOW_ACCOUNTS
+what chrome accounts do I have,SHOW_ACCOUNTS
+show signed in accounts,SHOW_ACCOUNTS
+switch account,SWITCH_ACCOUNT
+switch accounts,SWITCH_ACCOUNT
+switch my account,SWITCH_ACCOUNT
+switch gmail account,SWITCH_ACCOUNT
+switch chrome account,SWITCH_ACCOUNT
+switch my gmail account,SWITCH_ACCOUNT
+switch my chrome account,SWITCH_ACCOUNT
+change account,SWITCH_ACCOUNT
+change accounts,SWITCH_ACCOUNT
+change my account,SWITCH_ACCOUNT
+change gmail account,SWITCH_ACCOUNT
+change chrome account,SWITCH_ACCOUNT
+change my gmail account,SWITCH_ACCOUNT
+change my chrome account,SWITCH_ACCOUNT
+I want to switch account,SWITCH_ACCOUNT
+I want to switch accounts,SWITCH_ACCOUNT
+I want to change account,SWITCH_ACCOUNT
+switch to another account,SWITCH_ACCOUNT
+switch to another gmail account,SWITCH_ACCOUNT
+switch to another chrome account,SWITCH_ACCOUNT
+play shape of you,PLAY_MUSIC
+play believer,PLAY_MUSIC
+play kesariya,PLAY_MUSIC
+play some music,PLAY_MUSIC
+play the song perfect,PLAY_MUSIC
+play despacito on youtube,PLAY_MUSIC
+can you play blinding lights,PLAY_MUSIC
+please play lofi beats,PLAY_MUSIC
+play arijit singh songs,PLAY_MUSIC
+play a song by coldplay,PLAY_MUSIC
+i want to listen to thunder,PLAY_MUSIC
+listen to old hindi songs,PLAY_MUSIC
+play tum hi ho,PLAY_MUSIC
+could you play a punjabi song,PLAY_MUSIC
+put on some relaxing music,PLAY_MUSIC
+play attention by charlie puth,PLAY_MUSIC
+open file budget,OPEN_FILE
+open my project report file,OPEN_FILE
+open the assignment file,OPEN_FILE
+open invoice,OPEN_FILE
+open my notes,OPEN_FILE
+open file named syllabus,OPEN_FILE
+open the timetable,OPEN_FILE
+open my resume file,OPEN_FILE
+open college project,OPEN_FILE
+open my photo,OPEN_FILE
+open exam schedule,OPEN_FILE
+open report dot pdf,OPEN_FILE
+open the file data analysis,OPEN_FILE
+open my certificate,OPEN_FILE
+find and open my marksheet,OPEN_FILE
+open lecture notes,OPEN_FILE
+open the presentation file,OPEN_FILE
+open my projects folder,OPEN_FOLDER
+open the college folder,OPEN_FOLDER
+open folder named assignments,OPEN_FOLDER
+open python projects folder,OPEN_FOLDER
+open my study materials folder,OPEN_FOLDER
+open the photos folder,OPEN_FOLDER
+open d drive,OPEN_FOLDER
+open folder internship,OPEN_FOLDER
+open my backup folder,OPEN_FOLDER
+go to my college notes folder,OPEN_FOLDER
+open the movies folder,OPEN_FOLDER
+open the folder called work,OPEN_FOLDER
+open google chrome,OPEN_BROWSER
+open chrome browser,OPEN_BROWSER
+launch google chrome,OPEN_BROWSER
+start chrome,OPEN_BROWSER
+open web browser,OPEN_BROWSER
+increase brightness,BRIGHTNESS_UP
+increase the brightness,BRIGHTNESS_UP
+brightness up,BRIGHTNESS_UP
+raise the brightness,BRIGHTNESS_UP
+make the screen brighter,BRIGHTNESS_UP
+turn up the brightness,BRIGHTNESS_UP
+brighten the screen,BRIGHTNESS_UP
+increase screen brightness,BRIGHTNESS_UP
+make it brighter,BRIGHTNESS_UP
+more brightness,BRIGHTNESS_UP
+decrease brightness,BRIGHTNESS_DOWN
+decrease the brightness,BRIGHTNESS_DOWN
+brightness down,BRIGHTNESS_DOWN
+lower the brightness,BRIGHTNESS_DOWN
+make the screen dimmer,BRIGHTNESS_DOWN
+turn down the brightness,BRIGHTNESS_DOWN
+dim the screen,BRIGHTNESS_DOWN
+reduce screen brightness,BRIGHTNESS_DOWN
+make it darker,BRIGHTNESS_DOWN
+less brightness,BRIGHTNESS_DOWN
+next tab,NEXT_TAB
+switch tab,NEXT_TAB
+switch to the next tab,NEXT_TAB
+go to next tab,NEXT_TAB
+change tab,NEXT_TAB
+move to the next tab,NEXT_TAB
+control tab,NEXT_TAB
+switch to another tab,NEXT_TAB
+previous tab,PREVIOUS_TAB
+go to previous tab,PREVIOUS_TAB
+switch to the previous tab,PREVIOUS_TAB
+go back a tab,PREVIOUS_TAB
+last tab,PREVIOUS_TAB
+move to the previous tab,PREVIOUS_TAB
+control shift tab,PREVIOUS_TAB
+go to the tab on the left,PREVIOUS_TAB
+new tab,NEW_TAB
+open a new tab,NEW_TAB
+open new tab,NEW_TAB
+create a new tab,NEW_TAB
+add a new tab,NEW_TAB
+control t,NEW_TAB
+open another tab,NEW_TAB
+start a new tab,NEW_TAB
+new window,NEW_WINDOW
+open a new window,NEW_WINDOW
+open new window,NEW_WINDOW
+create a new window,NEW_WINDOW
+control n,NEW_WINDOW
+start a new window,NEW_WINDOW
+open another window,NEW_WINDOW
+make a new window,NEW_WINDOW
+close tab,CLOSE_TAB
+close this tab,CLOSE_TAB
+close the current tab,CLOSE_TAB
+remove tab,CLOSE_TAB
+remove this tab,CLOSE_TAB
+delete this tab,CLOSE_TAB
+control w,CLOSE_TAB
+shut this tab,CLOSE_TAB
+switch window,SWITCH_WINDOW
+switch windows,SWITCH_WINDOW
+switch to the next window,SWITCH_WINDOW
+alt tab,SWITCH_WINDOW
+change window,SWITCH_WINDOW
+go to the other window,SWITCH_WINDOW
+switch to another window,SWITCH_WINDOW
+switch between apps,SWITCH_WINDOW

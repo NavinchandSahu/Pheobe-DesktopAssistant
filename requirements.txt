@@ -1,0 +1,12 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+Pillow
+pycaw
+comtypes
+screen-brightness-control

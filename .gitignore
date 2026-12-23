@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+evaluation/results/*
+!evaluation/results/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
