@@ -1,4 +1,4 @@
-# Pheobe – NLP Desktop Assistant
+# Pheobe – Desktop Assistant
 
 Pheobe is a Python-based desktop assistant that combines **Natural Language Processing (NLP), voice interaction, and desktop automation**. It accepts spoken or typed commands, identifies the user's intent, extracts relevant details, and performs actions such as opening websites, finding files, managing Chrome profiles, controlling system settings, and navigating browser tabs and windows.
 
